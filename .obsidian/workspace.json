@@ -1,0 +1,296 @@
+{
+  "main": {
+    "id": "6aab2c58031bd7ef",
+    "type": "split",
+    "children": [
+      {
+        "id": "21e6e13978b236f4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "32883868822336a7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Maintenance of Machinery/3. Damages.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "3. Damages"
+            }
+          },
+          {
+            "id": "1bb024b1ed7b55e1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Maintenance of Machinery/4. Determination of States of Damage.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "4. Determination of States of Damage"
+            }
+          },
+          {
+            "id": "a928d6fc8a4477a8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Maintenance of Machinery/5. Elements of Maintenance.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "5. Elements of Maintenance"
+            }
+          },
+          {
+            "id": "5947412de3231c7c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Maintenance of Machinery/6. Decision Making.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "6. Decision Making"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c6154c46200075af",
+    "type": "split",
+    "children": [
+      {
+        "id": "70034e4f582264c2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "26e1604827a38255",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "0ff29dae75613678",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "131d4a83e7468828",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "right": {
+    "id": "c6364e0580a953ad",
+    "type": "split",
+    "children": [
+      {
+        "id": "d90b7513e519575c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f0d2c1880b59af3e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Pneumatics and Hydraulics/1. Symbols.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "b51524b9d943d5c2",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Heavy Duty and Machinery/Steering Hydraulic Systems.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "028ed2a764c98195",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "ad0344abd95880f8",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "c9510ede205a9143",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Maintenance of Machinery/Project.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "9bfaf9a2648292d3",
+            "type": "leaf",
+            "state": {
+              "type": "class-timetable-view",
+              "state": {},
+              "icon": "calendar-days",
+              "title": "Timetable"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 206.63702392578125,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "class-timetable:Timetable": false
+    }
+  },
+  "active": "32883868822336a7",
+  "lastOpenFiles": [
+    "Maintenance of Machinery/2. Lubricants & Mechanism of Lubrication.md",
+    "Maintenance of Machinery/3. Damages.md",
+    "Maintenance of Machinery/6. Decision Making.md",
+    "Maintenance of Machinery/5. Elements of Maintenance.md",
+    "Maintenance of Machinery/4. Determination of States of Damage.md",
+    "Maintenance of Machinery/1. Introduction.md",
+    "Abel Sintayhu RAC Sec. 1 A2.pdf",
+    "Abel Sintayhu - RAC Assignment 2 - Section 2.pdf",
+    "Refrigeration and Air Conditioning/Abel Sintayhu RAC Sec. 1 A2.md",
+    "Maintenance of Machinery/Project.md",
+    "IC Engines and Reciprocating Machines/Lab Report on Motor Lab Visit.md",
+    "Pneumatics and Hydraulics/Misc..md",
+    "Pneumatics and Hydraulics/Introduction to Symbols.md",
+    "Pneumatics and Hydraulics/Actuators.md",
+    "Pneumatics and Hydraulics/Motors.md",
+    "Pneumatics and Hydraulics/Valves.md",
+    "Pneumatics and Hydraulics/Accessories.md",
+    "Pneumatics and Hydraulics/Pumps.md",
+    "assets/Pasted image 20261110115606.png",
+    "assets/counterbalance_valve_vertical_cylinder.svg",
+    "assets/sequence_valve_clamp_and_drill_circuit.svg",
+    "assets/two_pump_unloading_circuit.svg",
+    "assets/reducing valve.png",
+    "assets/Pasted image 20261109231512.png",
+    "assets/solenoid-actuated valve.png",
+    "assets/Pasted image 20261109230758.png",
+    "assets/5 by 2 spool valve symbol.png",
+    "assets/5 by 2 spool valve.png",
+    "Excalidraw/Shuttle Valve.md",
+    "Excalidraw/Drawing 2026-11-09 22.29.32.excalidraw.md",
+    "Excalidraw/Pilot Operated Check Valve.md",
+    "Excalidraw/Check valve.md",
+    "Heavy Duty and Machinery/FEN02 Basic Engine Components/Camshafts.md",
+    "Heavy Duty and Machinery/Steering Hydraulic Systems.md",
+    "Classes/Machine Design Project II/Machine Design Project II.md",
+    "Heavy Duty and Machinery/FHY11 Intro to Machine Hydraulic System",
+    "Heavy Duty and Machinery/FHY01 Hydraulic Principles/Hydraulic Work.md",
+    "Heavy Duty and Machinery/FEN02 Basic Engine Components/Crankshafts.md",
+    "Heavy Duty and Machinery/FHY01 Hydraulic Principles",
+    "Heavy Duty and Machinery/FEN02 Basic Engine Components/Untitled 3.md",
+    "Heavy Duty and Machinery/FEN02 Basic Engine Components",
+    "Heavy Duty and Machinery",
+    "Refrigeration and Air Conditioning/Chapter idk",
+    "Classes/Machine Design Project II/Lectures",
+    "Classes/Machine Design Project II",
+    "Classes/IC Engines and Reciprocating Machines/Lectures"
+  ]
+}
