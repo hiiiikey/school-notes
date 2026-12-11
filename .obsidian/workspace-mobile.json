@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Maintenance of Machinery/8. Reliability and Maintainability prediction.md",
+                "file": "obsidian-plugins.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "8. Reliability and Maintainability prediction"
+              "title": "obsidian-plugins"
             }
           }
         ]
@@ -188,6 +188,18 @@
   },
   "active": "4758704406cd0a81",
   "lastOpenFiles": [
+    ".obsidian/plugins/omnisearch/manifest.json",
+    ".obsidian/plugins/omnisearch/main.js",
+    ".obsidian/plugins/omnisearch/data.json",
+    ".obsidian/plugins/omnisearch/styles.css",
+    ".obsidian/plugins/break-page/manifest.json",
+    ".obsidian/plugins/break-page/main.js",
+    ".obsidian/plugins/break-page/styles.css",
+    ".obsidian/plugins/obsidian-excalidraw-plugin/manifest.json",
+    ".obsidian/plugins/obsidian-excalidraw-plugin/main.js",
+    ".obsidian/plugins/obsidian-excalidraw-plugin/data.json",
+    ".obsidian/plugins/obsidian-excalidraw-plugin/styles.css",
+    "obsidian-plugins.md",
     "Maintenance of Machinery/8. Reliability and Maintainability prediction.md"
   ]
 }
