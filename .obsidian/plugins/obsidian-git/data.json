@@ -25,7 +25,7 @@
   "customMessageOnAutoBackup": false,
   "autoBackupAfterFileChange": false,
   "treeStructure": false,
-  "gitServerPasswordSecret": "",
+  "gitServerPasswordSecret": "school-noted-ipad-obsidian-git",
   "refreshSourceControl": false,
   "basePath": "",
   "differentIntervalCommitAndPush": false,
