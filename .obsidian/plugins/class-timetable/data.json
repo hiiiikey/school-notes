@@ -1,0 +1,48 @@
+{
+  "lang": "en",
+  "welcomed": true,
+  "roots": [
+    {
+      "path": "",
+      "label": ""
+    }
+  ],
+  "folderNotePattern": "{{folder}}.md",
+  "currentSemester": "",
+  "viewMode": "week",
+  "semesterStart": "",
+  "semesterEnd": "",
+  "upcomingDays": 7,
+  "holidays": "",
+  "templates": [
+    {
+      "id": "note",
+      "name": "Class notes",
+      "filename": "{{date:MMDD}}({{dow}}) {{course}}",
+      "body": "# Notes\n\n\n# Questions\n\n"
+    }
+  ],
+  "defaultTemplate": "note",
+  "plans": [],
+  "dayStart": null,
+  "dayEnd": null,
+  "tab": "week",
+  "statusBar": true,
+  "remindMins": 10,
+  "semesters": [
+    {
+      "id": "smxh6epe8",
+      "name": "",
+      "start": "",
+      "end": "",
+      "holidays": ""
+    }
+  ],
+  "semesterId": "smxh6epe8",
+  "memos": [],
+  "memoTrash": [],
+  "examOrder": {},
+  "starAsk": {
+    "seen": "3.0.1"
+  }
+}
