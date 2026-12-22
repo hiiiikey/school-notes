@@ -127,6 +127,12 @@ Largest Column: standard
 - ![[Pasted image 20261222221959.png]]
 - $Q=C_{v}\sqrt{ \Delta P /\underbrace{ S_{g} }_{ \text{Specific gravity of the liquid} }}$
 
+## 3.2 Non-Pressure Compensated Valve
+- System pressures are relatively constant and motoring speeds arent too critical
+- They work on the principle that flow through an orifice will be constant if pressure drop remains constant
+
+## Pressure-Compensated Valve
+- Flow rate ($\bar{}$) through a simple orifice depends on two factors: the orifice cross-sectional area ($A$) and the **pressure differential**
 
 # Methods of Actuating Valves
 ![[Pasted image 20261109230758.png|500]]
