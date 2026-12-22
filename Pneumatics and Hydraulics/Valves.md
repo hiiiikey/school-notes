@@ -122,8 +122,10 @@ Largest Column: standard
 	- velocity of cylinders
 	- speed control of hydraulic motors
 
-1. Orifice as a flow meter or Flow control device
-2. 
+## 3.1 Needle Valve
+- Designed to give fine control of flow in small-diameter piping
+- ![[Pasted image 20261222221959.png]]
+- 
 
 
 # Methods of Actuating Valves
