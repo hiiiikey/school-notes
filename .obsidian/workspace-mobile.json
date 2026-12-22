@@ -1,0 +1,204 @@
+{
+  "main": {
+    "id": "ca7a112581d65860",
+    "type": "split",
+    "children": [
+      {
+        "id": "b5565bbbec73ad73",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4758704406cd0a81",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Maintenance of Machinery/8. Reliability and Maintainability prediction.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "8. Reliability and Maintainability prediction"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "4085e1a688ac5267",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "43dd33cbe76d00af",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "alphabetical",
+            "autoReveal": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-folder-closed",
+          "title": "Files"
+        }
+      },
+      {
+        "id": "36f2d86ad05822d4",
+        "type": "leaf",
+        "state": {
+          "type": "search",
+          "state": {
+            "query": "",
+            "matchingCase": false,
+            "explainSearch": false,
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical"
+          },
+          "icon": "lucide-search",
+          "title": "Search"
+        }
+      },
+      {
+        "id": "d8481b9c11ca4c23",
+        "type": "leaf",
+        "state": {
+          "type": "tag",
+          "state": {
+            "sortOrder": "frequency",
+            "useHierarchy": true,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-tags",
+          "title": "Tags"
+        }
+      },
+      {
+        "id": "3c97155c6c98e214",
+        "type": "leaf",
+        "state": {
+          "type": "all-properties",
+          "state": {
+            "sortOrder": "frequency",
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-archive",
+          "title": "All properties"
+        }
+      },
+      {
+        "id": "6edd1d89689bc2cb",
+        "type": "leaf",
+        "state": {
+          "type": "bookmarks",
+          "state": {
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-bookmark",
+          "title": "Bookmarks"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "right": {
+    "id": "10d13b6b710410fa",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "766e781e1eb10f7a",
+        "type": "leaf",
+        "state": {
+          "type": "backlink",
+          "state": {
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical",
+            "showSearch": false,
+            "searchQuery": "",
+            "backlinkCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-coming-in",
+          "title": "Backlinks"
+        }
+      },
+      {
+        "id": "3ee43ad7d229d27e",
+        "type": "leaf",
+        "state": {
+          "type": "outgoing-link",
+          "state": {
+            "linksCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-going-out",
+          "title": "Outgoing links"
+        }
+      },
+      {
+        "id": "c7eff6f6b1150ad0",
+        "type": "leaf",
+        "state": {
+          "type": "outline",
+          "state": {
+            "followCursor": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-list",
+          "title": "Outline"
+        }
+      },
+      {
+        "id": "7670b5246b1bf108",
+        "type": "leaf",
+        "state": {
+          "type": "class-timetable-view",
+          "state": {},
+          "icon": "calendar-days",
+          "title": "Timetable"
+        }
+      }
+    ],
+    "currentTab": 3
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-importer:Import notes": false,
+      "omnisearch:Omnisearch": false,
+      "obsidian-git:Open Git source control": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "class-timetable:Timetable": false
+    }
+  },
+  "active": "4758704406cd0a81",
+  "lastOpenFiles": [
+    "obsidian-plugins.md",
+    ".obsidian/plugins/omnisearch/manifest.json",
+    ".obsidian/plugins/omnisearch/main.js",
+    ".obsidian/plugins/omnisearch/data.json",
+    ".obsidian/plugins/omnisearch/styles.css",
+    ".obsidian/plugins/break-page/manifest.json",
+    ".obsidian/plugins/break-page/main.js",
+    ".obsidian/plugins/break-page/styles.css",
+    ".obsidian/plugins/obsidian-excalidraw-plugin/manifest.json",
+    ".obsidian/plugins/obsidian-excalidraw-plugin/main.js",
+    ".obsidian/plugins/obsidian-excalidraw-plugin/data.json",
+    "Maintenance of Machinery/8. Reliability and Maintainability prediction.md"
+  ]
+}
