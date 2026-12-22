@@ -35,11 +35,11 @@ Number of Columns: 2
 Largest Column: standard
 ```
 
-![[Pasted image 20261109222323.png|200]]
+![[Pasted image 20261109222323.png|300]]
 
 --- column-break ---
 
-![[Pasted image 20261109222337.png|200]]
+![[Pasted image 20261109222337.png|300]]
 
 
 --- end-multi-column 
