@@ -125,7 +125,7 @@ Largest Column: standard
 ## 3.1 Needle Valve
 - Designed to give fine control of flow in small-diameter piping
 - ![[Pasted image 20261222221959.png]]
-- 
+- $Q=C_{v}\sqrt{ \Delta P /\underbrace{ S_{g} }_{ \text{Specific gravity of the liquid} }}$
 
 
 # Methods of Actuating Valves
