@@ -8,7 +8,7 @@ Two types of Pumps
 	- Hence it's very precise
 - Can stand high pressures -- upto 800 bar
 - Small, and has high volumetric efficiency
-- Usually a pressure relief valve is used to protect the pump against overpressure by diverting pump flo
+- Usually a pressure relief valve is used to protect the pump against overpressure
 - Two types, by type of motion
 	1. Rotary
 	2. Reciprocating
@@ -20,6 +20,7 @@ Two types of Pumps
 
 ## 2.1 Gear Pumps
 - Gear pumps are rotary positive displacement pumps that move fluid by trapping it between gear teeth as they rotate inside a close-fitting casing.
+- Fixed displacement only by geometrical necessity
 ### 2.1.1 External gear pumps
 - Two identical gears mesh and rotate side by side in opposite directions
 - ![[External pumps.png|400]]
@@ -56,6 +57,12 @@ Largest Column: standard
 - Volumetric Displacement per revolution: $\Large {Q=\frac{\pi}{4}(D_{c}^{2}-D_{r}^{2})L}$ where $L$ is width of rotor
 - They're good for Low Viscosity Fluids at High Pressures, and develop good vacuum
 - They're complex and not fit for high pressure applications
+
+### 2.2.1 Unbalanced Vane Pumps
+- Fixed OR variable displacement
+
+### 2.2.2 Balanced Vane Pumps
+- Fixed displacement only
 
 ## 2.3 Piston Pumps
 - It is the reciprocating motion that gives rise to the pumping process. 
