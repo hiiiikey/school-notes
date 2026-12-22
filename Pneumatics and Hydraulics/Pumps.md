@@ -1,6 +1,6 @@
 Two types of Pumps
-# 1. Dynamic pumps
-- Used for low pressure, high volume flowrate applications
+# 1. Dynamic (Non-Positive) pumps
+- Used for low pressure (250-300 psi), high volume flow rate applications
 - They cant withstand high pressure, hence we dont use them in fluid power applications
 - Generally used to transport fluids from one location to another
 # 2. Positive Displacement pumps
@@ -11,6 +11,7 @@ Two types of Pumps
 - Two types, by type of motion
 	1. Rotary
 	2. Reciprocating
+
 - By design, 
 	1. Gear pumps
 	2. Vane pumps
