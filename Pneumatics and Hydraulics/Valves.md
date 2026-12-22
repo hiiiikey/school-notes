@@ -100,6 +100,7 @@ Largest Column: standard
 - A sequence valve makes one branch of a circuit wait until another has finished.
 - Normally closed, opens when pressure line reaches its setting.
 - ![[sequence_valve_clamp_and_drill_circuit.svg|600]]
+- ![[Pasted image 20261222200855.png]]
 - The sequence of events:
 	1. Pressure arrives at the junction. Cylinder 1 has an open path and moves first, because the sequence valve is closed (offset arrow).
 	2. Cylinder 1 reaches the end of its stroke and stalls. Oil has nowhere left to go, so line pressure rises. This is the “stalling increases the pressure” from your text.
