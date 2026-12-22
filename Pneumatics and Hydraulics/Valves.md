@@ -43,7 +43,7 @@ Largest Column: standard
 
 
 --- end-multi-column 
-## 4. Four Way Valves
+## 4. Four Way Valvesl
 - Has four ports (from functional point of view) and four internal passages.
 - Can actuate double acting cylinder, rotary or sliding
 - ![[four_three_valve_symbol.svg|500]]
