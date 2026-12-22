@@ -132,7 +132,7 @@ Largest Column: standard
 - Flow rate ($\bar{Q}$) through a simple orifice depends on two factors: the orifice cross-sectional area ($\bar{A}$) and the **pressure differential** ($\Delta P$)
 - They work on the principle that flow through an orifice will be constant if pressure drop remains constant
 
-## Pressure-Compensated Valve
+## 3.3 Pressure-Compensated Valve
 - Combines a standard adjustable metering orifice with an internal, spring-loaded **compensator spool (hydrostat)** placed in series.
 - **Best Used For**: Machine tools, feed drives, conveyors, and winches where uniform movement speed must be maintained even as mechanical resistance varies.
 
