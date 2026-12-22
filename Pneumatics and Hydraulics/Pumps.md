@@ -4,10 +4,11 @@ Two types of Pumps
 - They cant withstand high pressure, hence we dont use them in fluid power applications
 - Generally used to transport fluids from one location to another
 # 2. Positive Displacement pumps
-- Fixed amount of fluid is pushed through the system per revolution of pump shaft
+- Fixed amount of fluid is pushed through the system per revolution of pump shaft, neglecting small internal leakage
 	- Hence it's very precise
 - Can stand high pressures -- upto 800 bar
 - Small, and has high volumetric efficiency
+- Usually a pressure relief valve is used to protect the pump against overpressure by diverting pump flo
 - Two types, by type of motion
 	1. Rotary
 	2. Reciprocating
