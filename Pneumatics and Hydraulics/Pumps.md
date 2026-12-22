@@ -101,4 +101,6 @@ $$
 
 
 
-
+# 4. Pumping Theory
+- All pumps operate on the princinple whereby a partial vacuum is created at the pump inlet due to internal operation of the pump.
+- 
