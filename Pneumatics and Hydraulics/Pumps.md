@@ -59,10 +59,14 @@ Largest Column: standard
 - They're complex and not fit for high pressure applications
 
 ### 2.2.1 Unbalanced Vane Pumps
-- Fixed OR variable displacement
+- Fixed OR variable displacement (by shifting the eccentricity between the circular housing and rotor to alter fluid output)
+- Features a circular cam ring (housing) with a central rotor mounted **eccentrically** (offset from the ring's center). This eccentricity creates expanding and contracting volume chambers as the rotor turns.
+- Has **one inlet port and one outlet port**.
 
 ### 2.2.2 Balanced Vane Pumps
 - Fixed displacement only
+- Features an **elliptical (cam-shaped) housing** with the rotor mounted directly in the geometric center.
+- Has **two inlet ports and two outlet ports**, mounted directly opposite of each other
 
 ## 2.3 Piston Pumps
 - It is the reciprocating motion that gives rise to the pumping process. 
