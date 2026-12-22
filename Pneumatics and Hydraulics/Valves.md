@@ -132,7 +132,8 @@ Largest Column: standard
 - They work on the principle that flow through an orifice will be constant if pressure drop remains constant
 
 ## Pressure-Compensated Valve
-- Flow rate ($\bar{}$) through a simple orifice depends on two factors: the orifice cross-sectional area ($A$) and the **pressure differential**
+- Flow rate ($\bar{Q}$) through a simple orifice depends on two factors: the orifice cross-sectional area ($\bar{A}$) and the **pressure differential** ($\Delta P$)
+- 
 
 # Methods of Actuating Valves
 ![[Pasted image 20261109230758.png|500]]
