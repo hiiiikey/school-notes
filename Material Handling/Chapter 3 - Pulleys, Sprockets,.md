@@ -1,0 +1,2 @@
+- In single fixed pulley systems, $\underbrace{ Z_{0} }_{ \text{Ideal/Theoretical Pulling Force} }=\overbrace{ Q }^{ \text{Live Load/ Lifted Load} }$ theoretically 
+- 
